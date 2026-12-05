@@ -1,0 +1,15 @@
+{
+  "schema_before": 1,
+  "schema_after": 2,
+  "tables": {
+    "notes": {
+      "keys": ["id"],
+      "preserve": {"body": "content", "pinned": "pinned"},
+      "new_columns": {"archived": 0}
+    }
+  },
+  "prefs": {
+    "use_dark_mode": "dark_mode",
+    "favorite_filters": "favorite_filters"
+  }
+}
